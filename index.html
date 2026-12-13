@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chatter</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+    @media(min-width:1001px) and (max-width:1439px){
+body{zoom:.85}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;color:#111;font-size:20px;line-height:1.35}
+a{text-decoration:none;color:inherit}
+h1,h2{font-size:48px;line-height:1.5}
+h3{font-size:24px}
+.logo{font-size:48px;font-weight:700;color:#543ee0}
+nav{height:98px;padding:0 72px;display:flex;align-items:center;justify-content:space-between}
+.links{display:flex;gap:24px;font-size:17px;font-weight:700}
+.auth{display:flex;gap:24px}
+.btn{display:inline-block;padding:14px 28px;border:1px solid #543ee0;border-radius:8px;background:#543ee0;color:#fff;font-weight:700}
+.outline{background:#fff;color:#111;padding:14px 52px}
+.hero{min-height:764px;padding:210px 228px;color:#fff;background:linear-gradient(#0008,#0008),url(images/hero.png) center/cover}
+.hero h1{max-width:920px}
+.hero p{max-width:750px;font-size:25px;margin:24px 0 32px}
+.about{display:flex;justify-content:space-between;gap:80px;padding:96px 98px 96px 72px}
+.about div{max-width:690px}
+.about p{margin-top:28px}
+.about img{width:500px;height:404px;object-fit:cover;border-radius:8px}
+.why{max-width:1040px;margin:auto;padding:0 20px 108px}
+.why h2{text-align:center;margin-bottom:24px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:54px}
+.card{border:1px solid #ddd;border-radius:8px;padding:18px;color:#666}
+.icon{width:92px;height:92px;border-radius:50%;background:#f7f5ff;display:grid;place-items:center}
+.icon img{width:32px}
+.card h3{color:#111;margin:20px 0 16px}
+.quote{background:#fff6e6;display:flex;align-items:center;gap:56px;padding:96px 80px}
+.quote>img{width:300px;height:300px;border-radius:50%;object-fit:cover}
+.quote h3{display:inline-block;margin:60px 8px 28px 0}
+.cta{display:flex;justify-content:center;align-items:center;gap:120px;padding:96px 72px}
+.faces{width:352px;height:412px;position:relative;flex-shrink:0}
+.faces img{position:absolute;width:154px;height:154px;border-radius:50%;object-fit:cover}
+.faces img:nth-child(2){right:0;top:127px}
+.faces img:nth-child(3){bottom:0}
+.cta>div:last-child{max-width:640px}
+.cta p{margin:24px 0 36px}
+footer{background:#fff6e6;display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;padding:60px 120px 160px 80px}
+footer a{display:block;margin-top:20px}
+footer h3+a{margin-top:30px}
+@media(max-width:1000px){
+nav{height:auto;flex-wrap:wrap;gap:16px;padding:20px}
+.hero{padding:100px 24px;min-height:0}
+h1,h2{font-size:34px}
+.about,.quote,.cta{flex-direction:column;padding:48px 24px}
+.about img{width:100%;height:auto}
+.cards{grid-template-columns:1fr}
+footer{padding:40px 24px}
+}
+</style>
+</head>
+<body>
+<nav>
+<a href="index.html" class="logo">CHATTER</a>
+<div class="links"><a href="#">Home</a><a href="#about">About us</a><a href="#contact">Contact</a><a href="#">Blogs</a></div>
+<div class="auth"><a class="btn outline" href="#">Log in</a><a class="btn" href="#">Sign up</a></div>
+</nav>
+
+<header class="hero">
+<h1>Welcome to Chatter: A Haven for Text-Based Content</h1>
+<p>Unleash the Power of Words, Connect with Like-minded Readers and Writers</p>
+<a class="btn" href="#">Get started</a>
+</header>
+
+<section class="about" id="about">
+<div><h2>About Chatter</h2>
+<p>Chatter is a multi-functional platform where authors and readers can have access to their own content. It aims to be a traditional bookworm’s heaven and a blog to get access to more text based content. Our vision is to foster an inclusive and vibrant community where diversity is celebrated. We encourage open-mindedness and respect for all individuals, regardless of their backgrounds or beliefs. By promoting dialogue and understanding, we strive</p></div>
+<img src="images/about.png" alt="People reading in a library">
+</section>
+
+<section class="why">
+<h2>Why you should join chatter</h2>
+<p>Our goal is to make writers and readers see our platform as their next heaven for blogging, ensuring ease in interactions, connecting with like-minded peers, have access to favorite content based on interests and able to communicate your great ideas with people</p>
+<div class="cards">
+<div class="card"><div class="icon"><img src="images/analytics.svg" alt=""></div><h3>Analytics</h3><p>Analytics to track the number of views, likes and comment and also analyze the performance of your articles over a period of time</p></div>
+<div class="card"><div class="icon"><img src="images/social.svg" alt=""></div><h3>Social interactions</h3><p>Users on the platform can interact with posts they like, comment and engage in discussions</p></div>
+<div class="card"><div class="icon"><img src="images/content.svg" alt=""></div><h3>Content creation</h3><p>Write nice and appealing with our in-built markdown, a rich text editor</p></div>
+</div>
+</section>
+
+<section class="quote">
+<img src="images/testimonial.png" alt="Adebobola Muhydeen">
+<div><p>"Chatter has become an integral part of my online experience. As a user of this incredible blogging platform, I have discovered a vibrant community of individuals who are passionate about sharing their ideas and engaging in thoughtful discussions.”</p>
+<h3>Adebobola Muhydeen,</h3><span>Software developer at Apple</span><br>
+<a class="btn" href="#">Join chatter</a></div>
+</section>
+
+<section class="cta">
+<div class="faces"><img src="images/avatar1.png" alt="Chatter member"><img src="images/avatar2.png" alt="Chatter member"><img src="images/avatar3.png" alt="Chatter member"></div>
+<div><h2>Write, read and connect with great minds on chatter</h2>
+<p>Share people your great ideas, and also read write-ups based on your interests. connect with people of same interests and goals</p>
+<a class="btn" href="#">Get started</a></div>
+</section>
+
+<footer id="contact">
+<div class="logo">CHATTER</div>
+<div><h3>Explore</h3><a href="#">community</a><a href="#">Trending blogs</a><a href="#">Chatter for teams</a></div>
+<div><h3>Support</h3><a href="#">Support docs</a><a href="#">Join slack</a><a href="#">Contact</a></div>
+<div><h3>Official blog</h3><a href="#">Official blog</a><a href="#">Engineering blog</a></div>
+</footer>
+</body>
+</html>
